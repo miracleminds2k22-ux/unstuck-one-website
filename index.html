@@ -1,0 +1,381 @@
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;UNSTUCK ONE — One Step, Beyond Limits&lt;/title&gt;
+&lt;meta name="description" content="UNSTUCK ONE — official website. Simple daily practices, self-understanding and steady action for clarity, energy and peace. One Step, Beyond Limits."&gt;
+&lt;meta name="theme-color" content="#04212f"&gt;
+&lt;meta property="og:type" content="website"&gt;
+&lt;meta property="og:title" content="UNSTUCK ONE — One Step, Beyond Limits"&gt;
+&lt;meta property="og:description" content="A better you is already within you. Simple practices for clarity, energy and peace."&gt;
+&lt;meta property="og:image" content="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"&gt;
+&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;
+&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;
+&lt;link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"&gt;
+&lt;style&gt;
+:root{
+--navy-900:#04212f;--navy-800:#072f42;--navy-700:#0b4257;--teal-600:#12677f;--teal-500:#1c86a0;
+--sky-400:#4aa6c4;--sky-200:#a9d7e6;--mist-100:#e8f2f6;--mist-50:#f5fafc;--sand:#e6d7c3;
+--ink:#0a2230;--text:#1c3946;--muted:#4e6b79;--white:#fff;
+--serif:"Cormorant Garamond","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+--maxw:1180px;--radius:18px;
+--shadow-sm:0 2px 10px rgba(7,47,66,.08);--shadow-md:0 14px 34px rgba(7,47,66,.13);--shadow-lg:0 26px 60px rgba(4,33,47,.25);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--text);background:var(--mist-50);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);color:var(--ink);line-height:1.15;margin:0 0 .6em;font-weight:600;letter-spacing:.2px}
+h1{font-size:clamp(2.5rem,6vw,4.5rem)}
+h2{font-size:clamp(1.9rem,3.6vw,2.9rem)}
+h3{font-size:clamp(1.25rem,2.2vw,1.6rem)}
+p{margin:0 0 1rem}
+a{color:var(--teal-600)}
+.container{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--navy-900);color:#fff;padding:.75rem 1.25rem;border-radius:0 0 10px 0;z-index:100}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--sky-400);outline-offset:3px;border-radius:6px}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(4,33,47,.86);backdrop-filter:blur(12px);border-bottom:1px solid rgba(169,215,230,.16);transition:background .3s ease,box-shadow .3s ease}
+.site-header.is-scrolled{background:rgba(4,33,47,.96);box-shadow:0 10px 30px rgba(4,33,47,.28)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.85rem;text-decoration:none;color:#fff}
+.emblem{width:46px;height:46px;flex:none;color:var(--sky-200)}
+.brand-text{display:flex;flex-direction:column;line-height:1.1}
+.wordmark{font-family:var(--serif);font-size:1.32rem;font-weight:700;letter-spacing:.16em;color:#fff}
+.tagline{font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;color:var(--sky-200);margin-top:.25rem}
+.nav-toggle{display:none;background:transparent;border:1px solid rgba(169,215,230,.4);border-radius:10px;color:#fff;width:46px;height:42px;cursor:pointer;align-items:center;justify-content:center}
+.nav-toggle span{display:block;width:20px;height:2px;background:#fff;position:relative;transition:transform .3s ease}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:#fff;transition:transform .3s ease}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(-90deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-90deg);opacity:0}
+#site-nav ul{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+#site-nav a{display:block;padding:.6rem .85rem;color:#e9f5f9;text-decoration:none;font-size:.94rem;font-weight:500;border-radius:10px;transition:background .2s ease,color .2s ease}
+#site-nav a:hover{background:rgba(169,215,230,.16);color:#fff}
+.nav-cta{border:1px solid var(--sky-400)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.95rem 1.6rem;border-radius:999px;font-weight:600;font-size:.98rem;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease}
+.btn-primary{background:linear-gradient(135deg,var(--sky-400),var(--teal-500));color:#04212f;box-shadow:var(--shadow-md)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-ghost{border-color:rgba(233,245,249,.6);color:#fff}
+.btn-ghost:hover{background:rgba(233,245,249,.14);transform:translateY(-2px)}
+.btn-outline{border-color:var(--teal-600);color:var(--teal-600);background:#fff}
+.btn-outline:hover{background:var(--mist-100);transform:translateY(-2px)}
+.hero{position:relative;display:grid;place-items:center;text-align:center;color:#fff;padding:clamp(5rem,14vh,9rem) 0 clamp(6rem,14vh,10rem);min-height:min(92vh,860px);background:linear-gradient(180deg,rgba(4,33,47,.86),rgba(7,47,66,.66) 45%,rgba(4,33,47,.94)),url("https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&amp;fit=crop&amp;w=2000&amp;q=80") center 35%/cover no-repeat,var(--navy-900)}
+.hero-inner{position:relative;z-index:2;max-width:52rem}
+.eyebrow{font-size:.72rem;letter-spacing:.42em;text-transform:uppercase;color:var(--sky-200);margin:0 0 1.4rem}
+.hero h1{color:#fff;margin-bottom:1.2rem;text-shadow:0 6px 34px rgba(4,33,47,.55)}
+.hero .lede{font-size:clamp(1.05rem,1.7vw,1.25rem);color:#e6f3f8;max-width:44rem;margin:0 auto 2.2rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center}
+.scroll-cue{position:absolute;bottom:1.6rem;left:50%;transform:translateX(-50%);color:var(--sky-200);font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;opacity:.85}
+.scroll-cue::after{content:"";display:block;width:1px;height:34px;margin:.6rem auto 0;background:linear-gradient(var(--sky-200),transparent)}
+section{padding:clamp(3.5rem,8vw,6rem) 0}
+.section-head{max-width:44rem;margin:0 auto clamp(2rem,4vw,3rem);text-align:center}
+.kicker{font-size:.7rem;letter-spacing:.34em;text-transform:uppercase;color:var(--teal-500);font-weight:600;margin-bottom:.9rem}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.benefits{background:var(--mist-100);padding:clamp(2.5rem,5vw,3.5rem) 0}
+.benefit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem;list-style:none;margin:0;padding:0}
+.benefit{background:#fff;border-radius:var(--radius);padding:1.6rem 1.3rem;box-shadow:var(--shadow-sm);text-align:center;transition:transform .3s ease,box-shadow .3s ease}
+.benefit:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.benefit svg{width:34px;height:34px;color:var(--teal-500);margin:0 auto .8rem}
+.benefit h3{font-family:var(--sans);font-size:1rem;font-weight:600;margin-bottom:.35rem}
+.benefit p{font-size:.9rem;color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.movement{border-left:2px solid var(--sky-200);padding:0 0 0 1.4rem;margin-bottom:1.6rem}
+.movement h3{font-size:1.15rem;margin-bottom:.2rem}
+.movement p{margin:0;color:var(--muted);font-size:.98rem}
+.about-quote{font-family:var(--serif);font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--navy-700);border-top:1px solid var(--sky-200);border-bottom:1px solid var(--sky-200);padding:1.6rem 0;margin-top:1rem}
+.elements{background:linear-gradient(180deg,var(--navy-900),var(--navy-800));color:#dcecf3}
+.elements h2{color:#fff}
+.elements .kicker{color:var(--sky-200)}
+.elements .section-head p{color:#bcd7e2}
+.element-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;list-style:none;margin:0;padding:0}
+.element-card{background:rgba(255,255,255,.06);border:1px solid rgba(169,215,230,.2);border-radius:var(--radius);padding:1.8rem 1.4rem;transition:transform .3s ease,background .3s ease,border-color .3s ease}
+.element-card:hover{transform:translateY(-5px);background:rgba(255,255,255,.1);border-color:var(--sky-400)}
+.element-card svg{width:38px;height:38px;margin-bottom:1rem}
+.element-card h3{color:#fff;font-size:1.05rem;letter-spacing:.24em;font-family:var(--sans);font-weight:600;margin-bottom:.3rem}
+.element-card .sub{color:var(--sky-200);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.7rem}
+.element-card p{color:#c3dbe5;font-size:.94rem;margin:0}
+.fire{color:#e8a06a}
+.water{color:#6fc3dd}
+.earth{color:#c9b48a}
+.air{color:#a9d7e6}
+.space{color:#d9d2f0}
+.programme-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.4rem}
+.programme{background:#fff;border:1px solid #dcebf1;border-radius:var(--radius);padding:2rem 1.7rem;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}
+.programme:hover{transform:translateY(-5px);box-shadow:var(--shadow-md)}
+.badge{align-self:flex-start;background:var(--sand);color:#5a4423;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem}
+.programme p{color:var(--muted)}
+.programme .meta{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-500);font-weight:600}
+.programme .btn{align-self:flex-start}
+.fellowship{background:var(--mist-100)}
+.fellowship-inner{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.fellowship ul{list-style:none;margin:1.2rem 0 1.8rem;padding:0}
+.fellowship li{display:flex;gap:.7rem;margin-bottom:.7rem}
+.fellowship li svg{width:20px;height:20px;flex:none;color:var(--teal-500);margin-top:.25rem}
+.fellowship-card{background:linear-gradient(160deg,var(--navy-800),var(--teal-600));color:#eaf6fa;border-radius:var(--radius);padding:2.2rem;box-shadow:var(--shadow-md)}
+.fellowship-card h3{color:#fff}
+.fellowship-card p{color:#cfe6ee}
+.closing{text-align:center;color:#fff;background:linear-gradient(180deg,rgba(4,33,47,.9),rgba(11,66,87,.9)),url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&amp;fit=crop&amp;w=1800&amp;q=80") center/cover no-repeat}
+.closing h2{color:#fff}
+.closing p{color:#dcecf3;max-width:38rem;margin:0 auto 2rem}
+.philosophy{font-size:.72rem;letter-spacing:.4em;text-transform:uppercase;color:var(--sky-200);margin-bottom:1.2rem}
+.site-footer{background:var(--navy-900);color:#a9c8d4;padding:3rem 0 2rem;font-size:.92rem}
+.footer-top{display:flex;flex-wrap:wrap;gap:2rem;justify-content:space-between;align-items:flex-start;padding-bottom:2rem;border-bottom:1px solid rgba(169,215,230,.16)}
+.footer-brand{display:flex;gap:.85rem;align-items:center;color:#fff}
+.footer-brand .emblem{width:40px;height:40px;color:var(--sky-200)}
+.footer-nav ul{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;list-style:none;margin:0;padding:0}
+.footer-nav a{color:#cfe6ee;text-decoration:none}
+.footer-nav a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;padding-top:1.4rem;font-size:.82rem;color:#8fb2c0}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.is-visible{opacity:1;transform:none}
+@media (max-width:860px){
+.nav-toggle{display:inline-flex}
+#site-nav{position:absolute;left:0;right:0;top:100%;background:var(--navy-900);border-bottom:1px solid rgba(169,215,230,.18);max-height:0;overflow:hidden;transition:max-height .35s ease}
+#site-nav.is-open{max-height:70vh;overflow:auto}
+#site-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.6rem 1.25rem 1.2rem}
+#site-nav a{padding:.85rem .4rem;border-bottom:1px solid rgba(169,215,230,.12);border-radius:0}
+.nav-cta{border:0}
+.wordmark{font-size:1.1rem}
+.emblem{width:40px;height:40px}
+}
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+.reveal{opacity:1;transform:none}
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;a class="skip-link" href="#main"&gt;Skip to main content&lt;/a&gt;
+&lt;header class="site-header" id="site-header"&gt;
+&lt;div class="container header-inner"&gt;
+&lt;a class="brand" href="#top" aria-label="UNSTUCK ONE — home"&gt;
+&lt;svg class="emblem" viewBox="0 0 96 96" aria-hidden="true" focusable="false"&gt;
+&lt;circle cx="48" cy="48" r="41" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="205 53" stroke-dashoffset="26" transform="rotate(-95 48 48)"/&gt;
+&lt;circle cx="48" cy="48" r="45.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="140 146" stroke-dashoffset="90" transform="rotate(35 48 48)" opacity=".55"/&gt;
+&lt;circle cx="48" cy="41" r="6.2" fill="currentColor"/&gt;
+&lt;path d="M48 49c-7.6 0-13.2 5.6-14.7 13.6-.6 3.2 1 5.6 4.1 5.6h21.2c3.1 0 4.7-2.4 4.1-5.6C61.2 54.6 55.6 49 48 49z" fill="currentColor"/&gt;
+&lt;path d="M24.4 74.6C30.2 70.7 38.4 68.4 48 68.4s17.8 2.3 23.6 6.2c2.3 1.5 1.3 4.6-1.5 4.6H25.9c-2.8 0-3.8-3.1-1.5-4.6z" fill="currentColor"/&gt;
+&lt;path d="M48 26.4c.4-5.2 4.6-8.8 9.8-8.6-.4 5.2-4.6 8.8-9.8 8.6z" fill="currentColor"/&gt;
+&lt;path d="M48 29.6c-.4-4-3.6-6.8-7.6-6.6.4 4 3.6 6.8 7.6 6.6z" fill="currentColor" opacity=".8"/&gt;
+&lt;/svg&gt;
+&lt;span class="brand-text"&gt;
+&lt;span class="wordmark"&gt;UNSTUCK ONE&lt;/span&gt;
+&lt;span class="tagline"&gt;One Step, Beyond Limits&lt;/span&gt;
+&lt;/span&gt;
+&lt;/a&gt;
+&lt;button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"&gt;
+&lt;span class="visually-hidden"&gt;Menu&lt;/span&gt;
+&lt;span aria-hidden="true"&gt;&lt;/span&gt;
+&lt;/button&gt;
+&lt;nav id="site-nav" aria-label="Primary"&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#elements"&gt;Five Elements&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#programmes"&gt;Programmes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#fellowship"&gt;Fellowship&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class="nav-cta" href="#programmes"&gt;7-Day Experience&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;/header&gt;
+&lt;main id="main"&gt;
+&lt;span id="top"&gt;&lt;/span&gt;
+&lt;section class="hero" aria-labelledby="hero-title"&gt;
+&lt;div class="container hero-inner"&gt;
+&lt;p class="eyebrow"&gt;Reset &amp;middot; Restart &amp;middot; Rebuild&lt;/p&gt;
+&lt;h1 id="hero-title"&gt;A Better You Is Already Within You.&lt;/h1&gt;
+&lt;p class="lede"&gt;UNSTUCK ONE is built on simple practices, honest self-understanding and daily action. Small steps, repeated with intention, bring clarity, energy and peace into ordinary days.&lt;/p&gt;
+&lt;div class="hero-actions"&gt;
+&lt;a class="btn btn-primary" href="#programmes"&gt;Explore the 7-Day Experience&lt;/a&gt;
+&lt;a class="btn btn-ghost" href="#about"&gt;Discover Our Approach&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p class="scroll-cue" aria-hidden="true"&gt;Scroll&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="benefits" aria-labelledby="benefits-title"&gt;
+&lt;div class="container"&gt;
+&lt;h2 id="benefits-title" class="visually-hidden"&gt;What you can work towards&lt;/h2&gt;
+&lt;ul class="benefit-grid"&gt;
+&lt;li class="benefit reveal"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"&gt;&lt;path d="M4 12h4l2-6 4 12 2-6h4" stroke-linecap="round" stroke-linejoin="round"/&gt;&lt;/svg&gt;&lt;h3&gt;Build Better Habits&lt;/h3&gt;&lt;p&gt;Small, repeatable actions that hold up on busy days.&lt;/p&gt;&lt;/li&gt;
+&lt;li class="benefit reveal"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"&gt;&lt;circle cx="12" cy="12" r="7.5"/&gt;&lt;circle cx="12" cy="12" r="2.6"/&gt;&lt;path d="M12 1.8v2.6M12 19.6v2.6M1.8 12h2.6M19.6 12h2.6" stroke-linecap="round"/&gt;&lt;/svg&gt;&lt;h3&gt;Gain Clarity&lt;/h3&gt;&lt;p&gt;See what matters, then decide without second-guessing.&lt;/p&gt;&lt;/li&gt;
+&lt;li class="benefit reveal"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"&gt;&lt;path d="M12 3v18M5 7l14 10M19 7L5 17" stroke-linecap="round"/&gt;&lt;/svg&gt;&lt;h3&gt;Find Balance&lt;/h3&gt;&lt;p&gt;Make room for rest, work and the people you love.&lt;/p&gt;&lt;/li&gt;
+&lt;li class="benefit reveal"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"&gt;&lt;path d="M12 20s-7-4.4-7-9.4A4 4 0 0 1 12 8a4 4 0 0 1 7 2.6c0 5-7 9.4-7 9.4z" stroke-linecap="round" stroke-linejoin="round"/&gt;&lt;/svg&gt;&lt;h3&gt;Manage Emotions&lt;/h3&gt;&lt;p&gt;Name what you feel, then respond instead of react.&lt;/p&gt;&lt;/li&gt;
+&lt;li class="benefit reveal"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"&gt;&lt;path d="M12 21c4-3 7-6.4 7-10.6A7 7 0 0 0 5 10.4C5 14.6 8 18 12 21z" stroke-linecap="round" stroke-linejoin="round"/&gt;&lt;path d="M12 21V9" stroke-linecap="round"/&gt;&lt;/svg&gt;&lt;h3&gt;Feel More Alive&lt;/h3&gt;&lt;p&gt;Reconnect with energy, curiosity and forward momentum.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section id="about" aria-labelledby="about-title"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-head reveal"&gt;
+&lt;p class="kicker"&gt;Our Philosophy&lt;/p&gt;
+&lt;h2 id="about-title"&gt;About UNSTUCK ONE&lt;/h2&gt;
+&lt;p&gt;Change rarely arrives as a dramatic overhaul. It begins with one honest decision, one clear step, one day at a time.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="about-grid"&gt;
+&lt;div class="reveal"&gt;
+&lt;p&gt;UNSTUCK ONE is a simple, practical approach to personal change. We believe in practices you can actually keep: short, plain-language routines that fit into ordinary days, supported by steady structure and honest self-reflection. The aim is not to become someone else — it is to unblock the person you already are, so clarity, energy and peace can surface through consistent daily action.&lt;/p&gt;
+&lt;p class="about-quote"&gt;One step, taken honestly, is worth more than a plan you never start.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="reveal"&gt;
+&lt;div class="movement"&gt;&lt;h3&gt;Reset&lt;/h3&gt;&lt;p&gt;Pause, clear the noise and notice where you actually are — without judgement.&lt;/p&gt;&lt;/div&gt;
+&lt;div class="movement"&gt;&lt;h3&gt;Restart&lt;/h3&gt;&lt;p&gt;Begin again as often as it takes. Starting over is not starting from zero.&lt;/p&gt;&lt;/div&gt;
+&lt;div class="movement"&gt;&lt;h3&gt;Rebuild&lt;/h3&gt;&lt;p&gt;Turn intention into repeatable daily action you can quietly rely on.&lt;/p&gt;&lt;/div&gt;
+&lt;a class="btn btn-outline" href="#elements"&gt;Discover the Five Elements&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section id="elements" class="elements" aria-labelledby="elements-title"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-head reveal"&gt;
+&lt;p class="kicker"&gt;The Framework&lt;/p&gt;
+&lt;h2 id="elements-title"&gt;Five Elements&lt;/h2&gt;
+&lt;p&gt;Five qualities to tend, one at a time. Together they form a simple map for steady personal change.&lt;/p&gt;
+&lt;/div&gt;
+&lt;ul class="element-grid"&gt;
+&lt;li class="element-card reveal"&gt;&lt;svg class="fire" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"&gt;&lt;path d="M12 3c3 4 6 5.6 6 9.6A6 6 0 0 1 6 12.6C6 8.6 9 7 12 3z" stroke-linejoin="round"/&gt;&lt;/svg&gt;&lt;h3&gt;FIRE&lt;/h3&gt;&lt;p class="sub"&gt;Energy &amp;amp; Discipline&lt;/p&gt;&lt;p&gt;Ignite motivation and keep it alive with steady, disciplined action.&lt;/p&gt;&lt;/li&gt;
+&lt;li class="element-card reveal"&gt;&lt;svg class="water" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"&gt;&lt;path d="M12 3.5c3.6 4.4 6 7.2 6 10.3a6 6 0 0 1-12 0c0-3.1 2.4-5.9 6-10.3z" stroke-linejoin="round"/&gt;&lt;/svg&gt;&lt;h3&gt;WATER&lt;/h3&gt;&lt;p class="sub"&gt;Emotions &amp;amp; Flow&lt;/p&gt;&lt;p&gt;Feel fully, move with change and let emotions pass through instead of sticking.&lt;/p&gt;&lt;/li&gt;
+&lt;li class="element-card reveal"&gt;&lt;svg class="earth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"&gt;&lt;path d="M3 18h18M6 18l6-11 6 11" stroke-linecap="round" stroke-linejoin="round"/&gt;&lt;/svg&gt;&lt;h3&gt;EARTH&lt;/h3&gt;&lt;p class="sub"&gt;Habits &amp;amp; Stability&lt;/p&gt;&lt;p&gt;Build simple routines and environments that hold steady under pressure.&lt;/p&gt;&lt;/li&gt;
+&lt;li class="element-card reveal"&gt;&lt;svg class="air" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"&gt;&lt;path d="M3 9h11a3 3 0 1 0-3-3M3 14h14a3 3 0 1 1-3 3M3 19h8" stroke-linecap="round"/&gt;&lt;/svg&gt;&lt;h3&gt;AIR&lt;/h3&gt;&lt;p class="sub"&gt;Mindset &amp;amp; Clarity&lt;/p&gt;&lt;p&gt;Quiet the noise, question old stories and think more clearly about what is next.&lt;/p&gt;&lt;/li&gt;
+&lt;li class="element-card reveal"&gt;&lt;svg class="space" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"&gt;&lt;circle cx="12" cy="12" r="8.5"/&gt;&lt;circle cx="12" cy="12" r="3"/&gt;&lt;/svg&gt;&lt;h3&gt;SPACE&lt;/h3&gt;&lt;p class="sub"&gt;Meaning &amp;amp; Inner Peace&lt;/p&gt;&lt;p&gt;Connect with purpose, stillness and a wider sense of who you are becoming.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section id="programmes" aria-labelledby="programmes-title"&gt;
+&lt;div class="container"&gt;
+&lt;div class="section-head reveal"&gt;
+&lt;p class="kicker"&gt;Guided Programmes&lt;/p&gt;
+&lt;h2 id="programmes-title"&gt;Choose Your Path&lt;/h2&gt;
+&lt;p&gt;Three structured journeys, each built on the same simple principle: one step at a time. Programmes are in preparation and will be announced here first.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="programme-grid"&gt;
+&lt;article class="programme reveal"&gt;
+&lt;span class="badge"&gt;Coming Soon&lt;/span&gt;
+&lt;h3&gt;7-Day Experience&lt;/h3&gt;
+&lt;p class="meta"&gt;Short reset&lt;/p&gt;
+&lt;p&gt;A gentle guided reset to help you begin with one clear daily step and a simple structure for the week ahead.&lt;/p&gt;
+&lt;a class="btn btn-outline" href="#fellowship"&gt;Get programme updates&lt;/a&gt;
+&lt;/article&gt;
+&lt;article class="programme reveal"&gt;
+&lt;span class="badge"&gt;Coming Soon&lt;/span&gt;
+&lt;h3&gt;21-Day Journey&lt;/h3&gt;
+&lt;p class="meta"&gt;Steady habit building&lt;/p&gt;
+&lt;p&gt;A longer arc for building consistent habits, with daily practices that grow in depth as your routine takes shape.&lt;/p&gt;
+&lt;a class="btn btn-outline" href="#fellowship"&gt;Get programme updates&lt;/a&gt;
+&lt;/article&gt;
+&lt;article class="programme reveal"&gt;
+&lt;span class="badge"&gt;Coming Soon&lt;/span&gt;
+&lt;h3&gt;90-Day Journey&lt;/h3&gt;
+&lt;p class="meta"&gt;Deep integration&lt;/p&gt;
+&lt;p&gt;An immersive path that weaves habits, mindset and meaning together across three months of steady practice.&lt;/p&gt;
+&lt;a class="btn btn-outline" href="#fellowship"&gt;Get programme updates&lt;/a&gt;
+&lt;/article&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section id="fellowship" class="fellowship" aria-labelledby="fellowship-title"&gt;
+&lt;div class="container fellowship-inner"&gt;
+&lt;div class="reveal"&gt;
+&lt;p class="kicker"&gt;Community&lt;/p&gt;
+&lt;h2 id="fellowship-title"&gt;Fellowship&lt;/h2&gt;
+&lt;p&gt;Progress is easier when you are not doing it alone. Fellowship is the UNSTUCK ONE community — people walking the same path, sharing honest experience and holding each other to gentle consistency.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"&gt;&lt;path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/&gt;&lt;/svg&gt;&lt;span&gt;Shared practices and prompts you can return to daily.&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"&gt;&lt;path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/&gt;&lt;/svg&gt;&lt;span&gt;Quiet accountability from people who understand the work.&lt;/span&gt;&lt;/li&gt;
+&lt;li&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"&gt;&lt;path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/&gt;&lt;/svg&gt;&lt;span&gt;Room to restart without judgement whenever life interrupts.&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="fellowship-card reveal"&gt;
+&lt;h3&gt;Fellowship details are being prepared&lt;/h3&gt;
+&lt;p&gt;We are shaping a small, calm space for the community. Until it opens, the simplest next step is to start where you are: one page, one practice, one day.&lt;/p&gt;
+&lt;a class="btn btn-primary" href="#programmes"&gt;See what is coming next&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class="closing" aria-labelledby="closing-title"&gt;
+&lt;div class="container reveal"&gt;
+&lt;p class="philosophy"&gt;Reset &amp;middot; Restart &amp;middot; Rebuild&lt;/p&gt;
+&lt;h2 id="closing-title"&gt;One Step, Beyond Limits.&lt;/h2&gt;
+&lt;p&gt;If something inside you is ready to move, it usually only needs one clear step to begin. Start with the 7-Day Experience, or explore the approach first.&lt;/p&gt;
+&lt;div class="hero-actions"&gt;
+&lt;a class="btn btn-primary" href="#programmes"&gt;Explore the 7-Day Experience&lt;/a&gt;
+&lt;a class="btn btn-ghost" href="#about"&gt;Discover Our Approach&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;/main&gt;
+&lt;footer class="site-footer"&gt;
+&lt;div class="container"&gt;
+&lt;div class="footer-top"&gt;
+&lt;div class="footer-brand"&gt;
+&lt;svg class="emblem" viewBox="0 0 96 96" aria-hidden="true" focusable="false"&gt;
+&lt;circle cx="48" cy="48" r="41" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="205 53" stroke-dashoffset="26" transform="rotate(-95 48 48)"/&gt;
+&lt;circle cx="48" cy="41" r="6.2" fill="currentColor"/&gt;
+&lt;path d="M48 49c-7.6 0-13.2 5.6-14.7 13.6-.6 3.2 1 5.6 4.1 5.6h21.2c3.1 0 4.7-2.4 4.1-5.6C61.2 54.6 55.6 49 48 49z" fill="currentColor"/&gt;
+&lt;path d="M24.4 74.6C30.2 70.7 38.4 68.4 48 68.4s17.8 2.3 23.6 6.2c2.3 1.5 1.3 4.6-1.5 4.6H25.9c-2.8 0-3.8-3.1-1.5-4.6z" fill="currentColor"/&gt;
+&lt;path d="M48 26.4c.4-5.2 4.6-8.8 9.8-8.6-.4 5.2-4.6 8.8-9.8 8.6z" fill="currentColor"/&gt;
+&lt;/svg&gt;
+&lt;div&gt;
+&lt;strong class="wordmark" style="font-size:1.05rem"&gt;UNSTUCK ONE&lt;/strong&gt;
+&lt;span class="tagline" style="display:block"&gt;One Step, Beyond Limits&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;nav class="footer-nav" aria-label="Footer"&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#elements"&gt;Five Elements&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#programmes"&gt;Programmes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#fellowship"&gt;Fellowship&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#top"&gt;Back to top&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;div class="footer-bottom"&gt;
+&lt;span&gt;&amp;copy; &lt;span id="year"&gt;2026&lt;/span&gt; UNSTUCK ONE. All rights reserved.&lt;/span&gt;
+&lt;span&gt;Reset &amp;middot; Restart &amp;middot; Rebuild&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/footer&gt;
+&lt;script&gt;
+(function(){
+var reduce = window.matchMedia &amp;&amp; window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var toggle = document.getElementById("nav-toggle");
+var nav = document.getElementById("site-nav");
+if(toggle &amp;&amp; nav){
+toggle.addEventListener("click", function(){
+var open = nav.classList.toggle("is-open");
+toggle.setAttribute("aria-expanded", open ? "true" : "false");
+});
+nav.addEventListener("click", function(e){
+if(e.target.tagName === "A"){ nav.classList.remove("is-open"); toggle.setAttribute("aria-expanded","false"); }
+});
+document.addEventListener("keydown", function(e){
+if(e.key === "Escape" &amp;&amp; nav.classList.contains("is-open")){ nav.classList.remove("is-open"); toggle.setAttribute("aria-expanded","false"); toggle.focus(); }
+});
+}
+var header = document.getElementById("site-header");
+function onScroll(){ if(header){ header.classList.toggle("is-scrolled", window.scrollY &gt; 12); } }
+window.addEventListener("scroll", onScroll, {passive:true});
+onScroll();
+var items = document.querySelectorAll(".reveal");
+if(reduce || !("IntersectionObserver" in window)){
+for(var i=0;i&lt;items.length;i++){ items[i].classList.add("is-visible"); }
+}else{
+var io = new IntersectionObserver(function(entries){
+entries.forEach(function(entry){ if(entry.isIntersecting){ entry.target.classList.add("is-visible"); io.unobserve(entry.target); } });
+},{threshold:0.12, rootMargin:"0px 0px -40px 0px"});
+for(var j=0;j&lt;items.length;j++){ io.observe(items[j]); }
+}
+var year = document.getElementById("year");
+if(year){ year.textContent = new Date().getFullYear(); }
+})();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
